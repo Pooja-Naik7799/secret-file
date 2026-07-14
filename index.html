@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A Journey Through Nature 🌿</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- Typed JS -->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <link rel="stylesheet" href="css/timeline.css">
+</head>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+<body>
+<audio id="bgMusic" loop>
+    <source src="audio.mp3" type="audio/mpeg">
+</audio>
+    <!-- Floating Leaves -->
+    <div class="leaves">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="overlay"></div>
+
+        <div class="content">
+
+            <h3>🌿 Happy Birthday Vignesh garu 🌿</h3>
+
+            <h1>
+                Instagram Couldn't Find U.<br>
+                
+Facebook Couldn't Tag U.<br>
+Nature Already Knew U <br>
+            </h1>
+
+            <span id="typing"></span>
+
+            <br><br>
+
+          <button onclick="scrollToReader()">
+    Begin The Journey →
+</button>
+
+        </div>
+
+    </section>
+<!-- ===================== -->
+<!-- Reader Section -->
+<!-- ===================== -->
+
+<section class="reader" id="reader">
+
+    <div class="reader-container">
+
+        <h2>📚 The Reader</h2>
+
+        <p class="intro">
+            Some people read books.
+
+            <br><br>
+
+            Others let books shape who they become.
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>🎯 Focus</h3>
+
+                <div class="progress">
+                    <div class="bar w100"></div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>📖 Curiosity</h3>
+
+                <div class="progress">
+                    <div class="bar w95"></div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>💪 Discipline</h3>
+
+                <div class="progress">
+                    <div class="bar w100"></div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>🌱 Wisdom</h3>
+
+                <div class="progress">
+                    <div class="bar w90"></div>
+                </div>
+            </div>
+
+        </div>
+
+        <blockquote>
+
+            "The quieter you become,<br>
+
+            the more you can hear."
+
+        </blockquote>
+
+    </div>
+
+</section>
+<!-- ========================= -->
+<!-- Nature Section -->
+<!-- ========================= -->
+
+<section class="nature">
+
+    <div class="sun"></div>
+
+    <div class="cloud cloud1"></div>
+    <div class="cloud cloud2"></div>
+
+    <div class="mountains">
+        <div class="mountain mountain1"></div>
+        <div class="mountain mountain2"></div>
+        <div class="mountain mountain3"></div>
+    </div>
+
+    <div class="trees">
+        🌲 🌲 🌲 🌲 🌲 🌲 🌲 🌲 🌲
+    </div>
+
+    <div class="river"></div>
+
+    <div class="nature-content">
+
+        <h2>🌿 Where Your Soul Belongs</h2>
+
+        <p>
+            Not everyone belongs to crowded cities.
+            <br><br>
+
+            Some people belong to forests,
+            where every breeze tells a story,
+            every sunrise brings hope,
+            and every leaf reminds us that growth is silent.
+        </p>
+
+        <blockquote>
+            "The forest never asks who you are.
+            It simply lets you breathe."
+        </blockquote>
+<button class="explore-btn">
+    Continue Through The Forest →
+</button>
+    </div>
+    </section>
+<!-- ================================= -->
+<!-- Personality Section -->
+<!-- ================================= -->
+
+<section class="personality">
+
+    <h2>The Things That Make You, You</h2>
+
+    <p class="subtitle">
+        Not every story is written in words.
+        Sometimes it's written in choices.
+    </p>
+
+    <div class="personality-grid">
+
+        <div class="personality-card">
+
+            <div class="emoji">
+                 <img src="assets/mutton.jpeg" alt="Mutton">
+            </div>
+
+            <h3>Comfort Food</h3>
+
+            <p>
+                Every great adventure deserves
+                a delicious ending.
+
+                And let's be honest...
+
+                Mutton probably wins every time.
+            </p>
+
+        </div>
+
+
+
+        <div class="personality-card">
+
+            <div class="emoji">
+                🌲
+            </div>
+
+            <h3>Peace</h3>
+
+            <p>
+
+                Your favorite destination
+                was never a crowded city.
+
+                It was always somewhere green.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- Tamil + Andhra -->
+<!-- ========================= -->
+
+<section class="journey">
+
+    <h2>❤️ Two Places. One Heart.</h2>
+
+    <div class="journey-container">
+
+        <div class="state">
+
+            <div class="icon">
+
+                <img src="assets/tamilnadu.jpeg" class="state-image">
+
+            </div>
+
+            <h3>Tamil Nadu</h3>
+
+            <p>
+                The place where
+                your journey began.
+            </p>
+
+        </div>
+
+        <div class="road">
+
+            🚶────────────🌿────────────🚶
+
+        </div>
+
+        <div class="state">
+
+            <div class="icon">
+
+                <img src="assets/andra.jpeg" class="state-image">
+
+            </div>
+
+            <h3>Andhra Pradesh</h3>
+
+            <p>
+
+                The place that became
+                another home.
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <blockquote>
+
+        "Some people belong to one place.
+
+        Some carry two homes in their heart."
+
+    </blockquote>
+
+  <section class="sky" id="sky">
+
+      <button onclick="scrollToSky()">
+
+        Continue The Journey →
+
+    </button>
+</section>
+<section class="night" id="night">
+
+    <div class="moon"></div>
+
+    <div class="stars"></div>
+    <div class="shooting-star"></div>
+<div class="shooting-star delay"></div>
+
+    <div class="fireflies">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <div class="night-content">
+
+        <h2>The Day Ends...</h2>
+
+        <p>
+
+            Every sunset reminds us
+
+            another beautiful day has passed.
+
+            Every star reminds us
+
+            there are still countless dreams ahead.
+
+        </p>
+
+      <div class="envelope" onclick="showLetter()">
+
+📩
+
+<p>Open the Letter</p>
+
+</div>
+
+    </div>
+
+</section>
+<section id="letter" style="display:none;">
+
+<div class="letter-card">
+
+<h2>Mr.Vignesh,</h2>
+
+<p>
+
+🔒 <strong>CLASSIFIED FILE</strong><br><br>
+
+ACCESS GRANTED...<br><br>
+
+━━━━━━━━━━━━━━━━━━<br><br>
+
+<strong>SUBJECT:</strong><br>
+Mr. Vignesh (Alias: Leo)<br><br>
+
+<strong>STATUS:</strong><br>
+One of a Kind 😎<br><br>
+
+━━━━━━━━━━━━━━━━━━<br><br>
+
+<strong>FACT #01</strong><br>
+Can read for hours<br>
+without asking,<br>
+"How many pages are left?" 📚<br><br>
+
+<strong>FACT #02</strong><br>
+Believes forests are<br>
+better than shopping malls. 🌲<br><br>
+
+<strong>FACT #03</strong><br>
+Missing from Instagram.<br>
+Last seen inside a book. 📖<br><br>
+
+<strong>FACT #04</strong><br>
+Mutton detected... 🍖<br>
+Attention level: 100%.<br><br>
+
+<strong>FACT #05</strong><br>
+Still proving that<br>
+being different is a superpower. 💯<br><br>
+
+━━━━━━━━━━━━━━━━━━<br><br>
+
+🔐 <strong>CONFIDENTIAL MESSAGE</strong><br><br>
+
+Keep being you.<br><br>
+
+The world already has<br>
+enough copies.<br><br>
+
+🎉 Happy Birthday, Leo! 🎉
+
+</p>
+
+<button onclick="openTimeMachine()">
+
+⏳ Enter the Time Machine
+
+</button>
+
+</div>
+
+</section>
+<section id="time-machine" style="display:none;">
+
+    <div class="time-container">
+
+        <h1>⏳ Time Machine</h1>
+
+        <p class="subtitle">
+            Every moment tells a story.
+        </p>
+
+        <div class="timeline-buttons">
+
+            <button onclick="showTime('past')">Past</button>
+
+            <button onclick="showTime('present')">Present</button>
+
+            <button onclick="showTime('future')">Future</button>
+
+        </div>
+
+        <div class="time-card active" id="past">
+
+            <h2>🌿 Past</h2>
+
+            <p>
+                Every lesson,
+                every smile,
+                every challenge...
+
+                shaped who you are today.
+
+                Thank your past.
+            </p>
+
+        </div>
+
+        <div class="time-card" id="present">
+
+            <h2>☀️ Present</h2>
+
+            <p>
+
+                Trust your choices.
+
+                You're exactly where you need to be.
+
+            </p>
+
+        </div>
+
+        <div class="time-card" id="future">
+
+    <h2>🚀 Future</h2>
+
+    <p>
+
+        Dream boldly.
+
+        Work quietly.
+
+        Keep becoming
+        the person
+        you aspire to be.
+
+    </p>
+
+    <button class="portal-btn" onclick="startCelebration()">
+
+        Open Your Future ✨
+
+    </button>
+
+</div>
+
+    </div>
+
+</section>
+<section id="celebration">
+
+    <div class="celebration-content">
+
+        <h1>🎉 APPY APPY  BORN DAY 🎉</h1>
+
+        <h2>Another Beautiful Chapter Begins...</h2>
+
+        <p>
+
+            Congratulations.
+
+            Not just for another birthday.
+
+            But for the person
+            you've become.
+
+
+            Keep smiling.
+
+        </p>
+
+        <h3>
+
+            May every dream
+            become your reality.
+
+        </h3>
+
+    </div>
+
+</section>
+<div class="signature">
+
+Made   by Pooja.
+
+</div>
+<script src="script.js"></script>
+
+</body>
+</html>

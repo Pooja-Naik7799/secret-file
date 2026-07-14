@@ -1,0 +1,1101 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    overflow-x:hidden;
+    background:#000;
+}
+
+/* HERO */
+
+.hero{
+
+    height:100vh;
+
+    background-image:
+    linear-gradient(rgba(0,0,0,.45),
+    rgba(0,0,0,.55)),
+    url("https://images.unsplash.com/photo-1448375240586-882707db888b");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    position:relative;
+}
+
+.content{
+
+    text-align:center;
+    color:white;
+    z-index:10;
+    animation:fadeUp 2s;
+}
+
+.content h3{
+
+    color:#9be15d;
+    font-weight:500;
+    letter-spacing:2px;
+}
+
+.content h1{
+
+    margin-top:15px;
+    font-size:60px;
+    line-height:1.2;
+}
+
+#typing{
+
+    color:#d8f3dc;
+    font-size:22px;
+}
+
+button{
+
+    margin-top:40px;
+
+    padding:16px 40px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#2d6a4f;
+
+    color:white;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:.4s;
+}
+
+button:hover{
+
+    transform:translateY(-6px);
+
+    background:#40916c;
+}
+
+/* Floating Leaves */
+
+.leaves span{
+
+    position:absolute;
+
+    width:20px;
+
+    height:20px;
+
+    background:#95d5b2;
+
+    opacity:.5;
+
+    border-radius:3px;
+
+    animation:fall linear infinite;
+}
+
+.leaves span:nth-child(1){
+
+left:10%;
+animation-duration:12s;
+animation-delay:0s;
+}
+
+.leaves span:nth-child(2){
+
+left:25%;
+animation-duration:15s;
+animation-delay:3s;
+}
+
+.leaves span:nth-child(3){
+
+left:40%;
+animation-duration:10s;
+animation-delay:1s;
+}
+
+.leaves span:nth-child(4){
+
+left:55%;
+animation-duration:18s;
+animation-delay:4s;
+}
+
+.leaves span:nth-child(5){
+
+left:70%;
+animation-duration:12s;
+animation-delay:2s;
+}
+
+.leaves span:nth-child(6){
+
+left:82%;
+animation-duration:14s;
+animation-delay:6s;
+}
+
+.leaves span:nth-child(7){
+
+left:92%;
+animation-duration:17s;
+animation-delay:5s;
+}
+
+.leaves span:nth-child(8){
+
+left:50%;
+animation-duration:13s;
+animation-delay:7s;
+}
+
+@keyframes fall{
+
+0%{
+
+transform:translateY(-100px) rotate(0deg);
+}
+
+100%{
+
+transform:translateY(110vh) rotate(360deg);
+}
+
+}
+
+@keyframes fadeUp{
+
+0%{
+
+opacity:0;
+
+transform:translateY(50px);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+@media(max-width:768px){
+
+.content h1{
+
+font-size:38px;
+}
+
+#typing{
+
+font-size:18px;
+}
+}
+/* ========================= */
+/* Reader Section */
+/* ========================= */
+
+.reader{
+
+    min-height:100vh;
+
+    background:#0b3d2e;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:80px 10%;
+}
+
+.reader-container{
+
+    width:100%;
+
+    max-width:1000px;
+
+    text-align:center;
+}
+
+.reader h2{
+
+    font-size:55px;
+
+    margin-bottom:20px;
+
+    color:#95d5b2;
+}
+
+.intro{
+
+    font-size:22px;
+
+    line-height:1.8;
+
+    margin-bottom:60px;
+}
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+    gap:30px;
+}
+
+.card{
+
+    background:#1b4332;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    transition:.4s;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+}
+
+.card h3{
+
+    margin-bottom:20px;
+}
+
+.progress{
+
+    width:100%;
+
+    height:12px;
+
+    background:#2d6a4f;
+
+    border-radius:20px;
+
+    overflow:hidden;
+}
+
+.bar{
+
+    height:100%;
+
+    background:#95d5b2;
+
+    border-radius:20px;
+
+    animation:grow 2s;
+}
+
+.w100{
+
+    width:100%;
+}
+
+.w95{
+
+    width:95%;
+}
+
+.w90{
+
+    width:90%;
+}
+
+blockquote{
+
+    margin-top:70px;
+
+    font-size:28px;
+
+    font-style:italic;
+
+    color:#d8f3dc;
+
+    line-height:1.7;
+}
+
+@keyframes grow{
+
+    from{
+
+        width:0;
+    }
+}
+/* ========================= */
+/* Nature Section */
+/* ========================= */
+
+.nature{
+
+    min-height:100vh;
+
+    position:relative;
+
+    overflow:hidden;
+
+    background:linear-gradient(#7ec8ff,#dff6ff);
+
+}
+
+/* Sun */
+
+.sun{
+
+    position:absolute;
+
+    width:140px;
+
+    height:140px;
+
+    background:#FFD54F;
+
+    border-radius:50%;
+
+    top:80px;
+
+    right:120px;
+
+    box-shadow:0 0 80px #FFD54F;
+
+    animation:pulseSun 4s infinite;
+}
+
+/* Clouds */
+
+.cloud{
+
+    position:absolute;
+
+    width:180px;
+
+    height:60px;
+
+    background:white;
+
+    border-radius:60px;
+
+    opacity:.8;
+}
+
+.cloud::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:80px;
+
+    height:80px;
+
+    background:white;
+
+    border-radius:50%;
+
+    top:-30px;
+
+    left:30px;
+}
+
+.cloud::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:70px;
+
+    height:70px;
+
+    background:white;
+
+    border-radius:50%;
+
+    top:-20px;
+
+    right:30px;
+}
+
+.cloud1{
+
+    top:90px;
+
+    animation:cloudMove 35s linear infinite;
+}
+
+.cloud2{
+
+    top:170px;
+
+    animation:cloudMove 45s linear infinite;
+}
+
+/* Mountains */
+
+.mountains{
+
+    position:absolute;
+
+    bottom:180px;
+
+    width:100%;
+}
+
+.mountain{
+
+    position:absolute;
+
+    width:0;
+
+    height:0;
+
+    border-left:220px solid transparent;
+
+    border-right:220px solid transparent;
+
+    border-bottom:320px solid #3b7d3b;
+}
+
+.mountain1{
+
+    left:5%;
+}
+
+.mountain2{
+
+    left:35%;
+
+    border-bottom-color:#2f6d2f;
+}
+
+.mountain3{
+
+    right:5%;
+}
+
+/* Trees */
+
+.trees{
+
+    position:absolute;
+
+    bottom:120px;
+
+    width:100%;
+
+    text-align:center;
+
+    font-size:55px;
+}
+
+/* River */
+
+.river{
+
+    position:absolute;
+
+    bottom:0;
+
+    width:100%;
+
+    height:120px;
+
+    background:#4FC3F7;
+
+    animation:river 2s ease-in-out infinite alternate;
+}
+
+/* Text */
+
+.nature-content{
+
+    position:relative;
+
+    z-index:10;
+
+    text-align:center;
+
+    padding-top:260px;
+
+    width:80%;
+
+    margin:auto;
+}
+
+.nature-content h2{
+
+    font-size:55px;
+
+    color:#1B4332;
+
+    margin-bottom:30px;
+}
+
+.nature-content p{
+
+    font-size:24px;
+
+    line-height:1.8;
+
+    color:#234;
+}
+
+.nature-content blockquote{
+
+    margin-top:60px;
+
+    font-size:28px;
+
+    color:#0b3d2e;
+
+    font-style:italic;
+}
+
+/* Animations */
+
+@keyframes cloudMove{
+
+    from{
+
+        left:-250px;
+    }
+
+    to{
+
+        left:120%;
+    }
+}
+
+@keyframes river{
+
+    from{
+
+        transform:translateY(0);
+    }
+
+    to{
+
+        transform:translateY(6px);
+    }
+}
+
+@keyframes pulseSun{
+
+    50%{
+
+        transform:scale(1.08);
+    }
+}
+
+@media(max-width:768px){
+
+.nature-content h2{
+
+font-size:38px;
+}
+
+.nature-content p{
+
+font-size:18px;
+}
+
+.trees{
+
+font-size:32px;
+}
+
+.sun{
+
+width:90px;
+height:90px;
+right:30px;
+}
+}
+.explore-btn{
+    margin-top:40px;
+}
+/* ================================= */
+/* Personality */
+/* ================================= */
+
+.personality{
+
+background:#eef8ef;
+
+padding:100px 10%;
+
+text-align:center;
+
+}
+
+.personality h2{
+
+font-size:52px;
+
+color:#1b4332;
+
+margin-bottom:20px;
+
+}
+
+.subtitle{
+
+font-size:22px;
+
+margin-bottom:70px;
+
+color:#444;
+
+}
+
+.personality-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+gap:35px;
+
+}
+
+.personality-card{
+
+background:white;
+
+padding:35px;
+
+border-radius:20px;
+
+box-shadow:0 10px 30px rgba(0,0,0,.15);
+
+transition:.4s;
+
+}
+
+.personality-card:hover{
+
+transform:translateY(-15px);
+
+}
+
+.emoji{
+
+font-size:60px;
+
+margin-bottom:20px;
+
+}
+
+.personality-card h3{
+
+margin-bottom:20px;
+
+color:#2d6a4f;
+
+}
+
+.personality-card p{
+
+line-height:1.8;
+
+font-size:18px;
+
+}
+
+/* Journey */
+
+.journey{
+
+background:#1b4332;
+
+color:white;
+
+padding:100px 10%;
+
+text-align:center;
+
+}
+
+.journey h2{
+
+font-size:50px;
+
+margin-bottom:60px;
+
+}
+
+.journey-container{
+
+display:flex;
+
+justify-content:space-around;
+
+align-items:center;
+
+flex-wrap:wrap;
+
+gap:40px;
+
+}
+
+.state{
+
+width:280px;
+
+}
+
+.icon{
+
+font-size:65px;
+
+margin-bottom:20px;
+
+}
+
+.road{
+
+font-size:30px;
+
+color:#95d5b2;
+
+}
+
+.journey blockquote{
+
+margin:70px 0;
+
+font-size:28px;
+
+font-style:italic;
+
+line-height:1.6;
+
+color:#d8f3dc;
+
+}
+
+@media(max-width:768px){
+
+.journey-container{
+
+flex-direction:column;
+
+}
+
+.road{
+
+transform:rotate(90deg);
+
+}
+
+.personality h2,
+.journey h2{
+
+font-size:38px;
+
+}
+
+.subtitle{
+
+font-size:18px;
+
+}
+
+}
+.image-box{
+
+    display:flex;
+    justify-content:center;
+    margin-bottom:20px;
+
+}
+
+.image-box img{
+
+    width:120px;
+    height:120px;
+
+    object-fit:cover;
+
+    border-radius:20px;
+
+    transition:.4s;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.3);
+
+}
+
+.image-box img:hover{
+
+    transform:scale(1.08);
+
+}
+.state-image{
+
+width:500px;
+
+height:500px;
+
+object-fit:cover;
+
+border-radius:50px;
+
+margin-bottom:50px;
+
+transition:.4s;
+
+box-shadow:0 12px 25px rgba(0,0,0,.3);
+
+}
+
+.state-image:hover{
+
+transform:scale(1.05);
+
+}
+.night{
+
+min-height:100vh;
+
+background:linear-gradient(#02111d,#000814);
+
+position:relative;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+overflow:hidden;
+
+text-align:center;
+
+color:white;
+
+}
+
+.moon{
+
+width:150px;
+
+height:150px;
+
+border-radius:50%;
+
+background:white;
+
+position:absolute;
+
+top:80px;
+
+right:120px;
+
+box-shadow:0 0 80px white;
+
+}
+
+.night-content{
+
+width:80%;
+
+max-width:800px;
+
+z-index:10;
+
+}
+
+.night-content h2{
+
+font-size:60px;
+
+margin-bottom:30px;
+
+color:#FFD166;
+
+}
+
+.night-content p{
+
+font-size:24px;
+
+line-height:1.8;
+
+margin-bottom:50px;
+
+}
+.fireflies span{
+
+position:absolute;
+
+width:8px;
+
+height:8px;
+
+background:#ffe66d;
+
+border-radius:50%;
+
+box-shadow:0 0 15px yellow;
+
+animation:fly 10s linear infinite;
+
+}
+
+.fireflies span:nth-child(1){
+
+left:10%;
+
+top:70%;
+
+animation-duration:7s;
+
+}
+
+.fireflies span:nth-child(2){
+
+left:30%;
+
+top:60%;
+
+animation-duration:10s;
+
+}
+
+.fireflies span:nth-child(3){
+
+left:50%;
+
+top:75%;
+
+animation-duration:8s;
+
+}
+
+.fireflies span:nth-child(4){
+
+left:70%;
+
+top:65%;
+
+animation-duration:9s;
+
+}
+
+.fireflies span:nth-child(5){
+
+left:85%;
+
+top:80%;
+
+animation-duration:11s;
+
+}
+
+.fireflies span:nth-child(6){
+
+left:60%;
+
+top:55%;
+
+animation-duration:12s;
+
+}
+
+@keyframes fly{
+
+0%{
+
+transform:translateY(0);
+
+opacity:.3;
+
+}
+
+50%{
+
+transform:translateY(-40px);
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(0);
+
+opacity:.3;
+
+}
+
+}
+.envelope{
+
+font-size:70px;
+
+cursor:pointer;
+
+animation:float 3s ease-in-out infinite;
+
+margin-top:50px;
+
+}
+
+.envelope p{
+
+font-size:20px;
+
+margin-top:15px;
+
+}
+
+@keyframes float{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-15px);
+
+}
+
+100%{
+
+transform:translateY(0);
+
+}
+
+}
+body{
+    cursor:url("assets/icons/leaf.png"),auto;
+}
