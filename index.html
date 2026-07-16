@@ -59,7 +59,7 @@ Nature Already Knew U <br>
 
             <br><br>
 
-          <button onclick="scrollToReader()">
+          <button onclick="scrollToClassified()">
     Begin The Journey →
 </button>
 
@@ -67,70 +67,41 @@ Nature Already Knew U <br>
 
     </section>
 <!-- ===================== -->
-<!-- Reader Section -->
-<!-- ===================== -->
 
-<section class="reader" id="reader">
+<!-- ========================= -->
+<!-- Classified Personality -->
+<!-- ========================= -->
 
-    <div class="reader-container">
+<section class="classified" id="classified">
 
-        <h2>📚 The Reader</h2>
+    <div class="classified-box">
 
-        <p class="intro">
-            Some people read books.
+        <h4>🔒 ACCESS GRANTED</h4>
 
-            <br><br>
+        <h1>CLASSIFIED PERSONALITY REPORT</h1>
 
-            Others let books shape who they become.
-        </p>
+        <div class="scan"></div>
 
-        <div class="cards">
+        <div class="report">
 
-            <div class="card">
-                <h3>🎯 Focus</h3>
+            <p><strong>Subject :</strong> Mr. Vignesh (Alias: Leo 🦁)</p>
 
-                <div class="progress">
-                    <div class="bar w100"></div>
-                </div>
-            </div>
+            <p><strong>Species :</strong> Extremely Rare</p>
 
-            <div class="card">
-                <h3>📖 Curiosity</h3>
+            <p><strong>Status :</strong> Still Giving Advice...</p>
 
-                <div class="progress">
-                    <div class="bar w95"></div>
-                </div>
-            </div>
-
-            <div class="card">
-                <h3>💪 Discipline</h3>
-
-                <div class="progress">
-                    <div class="bar w100"></div>
-                </div>
-            </div>
-
-            <div class="card">
-                <h3>🌱 Wisdom</h3>
-
-                <div class="progress">
-                    <div class="bar w90"></div>
-                </div>
-            </div>
+            <p><strong>Threat Level :</strong> Too Calm To Handle 🌿</p>
 
         </div>
 
-        <blockquote>
-
-            "The quieter you become,<br>
-
-            the more you can hear."
-
-        </blockquote>
+      <button onclick="scrollToNature()">
+Continue →
+</button>
 
     </div>
 
 </section>
+
 <!-- ========================= -->
 <!-- Nature Section -->
 <!-- ========================= -->
@@ -172,9 +143,7 @@ Nature Already Knew U <br>
             "The forest never asks who you are.
             It simply lets you breathe."
         </blockquote>
-<button class="explore-btn">
-    Continue Through The Forest →
-</button>
+
     </div>
     </section>
 <!-- ================================= -->
@@ -338,74 +307,229 @@ Nature Already Knew U <br>
             there are still countless dreams ahead.
 
         </p>
-
-      <div class="envelope" onclick="showLetter()">
-
-📩
-
-<p>Open the Letter</p>
-
-</div>
+<div class="envelope" onclick="showLetter()">
+            📩
+            <p>Open Secret File</p>
+        </div>
 
     </div>
-
 </section>
-<section id="letter" style="display:none;">
+<section id="letter">
 
-<div class="letter-card">
+<div class="terminal">
 
-<h2>Mr.Vignesh,</h2>
+<h1>🔒 CLASSIFIED DATABASE</h1>
+
+<p class="loading">
+Connecting To Secure Server...
+</p>
+
+<div id="factContainer">
+
+<div class="fact active">
+
+<h2>📁 SECRET FILE #01</h2>
 
 <p>
 
-🔒 <strong>CLASSIFIED FILE</strong><br><br>
+Advice Requested
 
-ACCESS GRANTED...<br><br>
+<br><br>
 
-━━━━━━━━━━━━━━━━━━<br><br>
+<b>0%</b>
 
-<strong>SUBJECT:</strong><br>
-Mr. Vignesh (Alias: Leo)<br><br>
+<br><br>
 
-<strong>STATUS:</strong><br>
-One of a Kind 😎<br><br>
+Advice Given
 
-━━━━━━━━━━━━━━━━━━<br><br>
+<br><br>
 
-<strong>FACT #01</strong><br>
-Can read for hours<br>
-without asking,<br>
-"How many pages are left?" 📚<br><br>
+<b>100%</b>
 
-<strong>FACT #02</strong><br>
-Believes forests are<br>
-better than shopping malls. 🌲<br><br>
-
-<strong>FACT #03</strong><br>
-Missing from Instagram.<br>
-Last seen inside a book. 📖<br><br>
-
-<strong>FACT #04</strong><br>
-Mutton detected... 🍖<br>
-Attention level: 100%.<br><br>
-
-<strong>FACT #05</strong><br>
-Still proving that<br>
-being different is a superpower. 💯<br><br>
-
-━━━━━━━━━━━━━━━━━━<br><br>
-
-🔐 <strong>CONFIDENTIAL MESSAGE</strong><br><br>
-
-Keep being you.<br><br>
-
-The world already has<br>
-enough copies.<br><br>
-
-🎉 Happy Birthday, Leo! 🎉
+😂
 
 </p>
 
+</div>
+
+<div class="fact">
+
+<h2>📁 SECRET FILE #02</h2>
+
+<p>
+
+Instagram Status
+
+<br><br>
+
+Searching...
+
+<br><br>
+
+User Not Found 📵
+
+</p>
+
+</div>
+
+<div class="fact">
+
+<h2>📁 SECRET FILE #03</h2>
+
+<p>
+
+Reading Mode
+
+<br><br>
+
+Started...
+
+<br><br>
+
+6 Hours Later...
+
+<br><br>
+
+Still Reading 📚
+
+</p>
+
+</div>
+
+<div class="fact">
+
+<h2>📁 SECRET FILE #04</h2>
+
+<p>
+
+🍖
+
+Mutton Located
+
+<br><br>
+
+Brain Processing...
+
+<br><br>
+
+Mission Accepted 😂
+
+</p>
+
+</div>
+
+<div class="fact">
+
+<h2>📁 SECRET FILE #05</h2>
+
+<p>
+
+Friendship Algorithm
+
+<br><br>
+
+Talk Once
+
+↓
+
+Become Friends
+
+↓
+
+No Escape 😆
+
+</p>
+
+</div>
+
+<div class="fact">
+
+<h2>📁 FINAL REPORT</h2>
+
+<p>
+
+Subject
+
+<br>
+
+Mr. Vignesh (Leo)
+
+<br><br>
+
+Status
+
+<br>
+
+One Of A Kind 😎
+
+</p>
+
+<button onclick="showWarning()">
+
+Reveal Final Warning 🚨
+
+</button>
+
+</div>
+
+</div>
+
+<div style="text-align:center;margin-top:40px;">
+
+<button id="nextFactBtn" onclick="nextFact()">
+
+NEXT FILE ▶
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+<section id="warning">
+
+<div class="warning-box">
+
+<h1>🚨 WARNING 🚨</h1>
+
+<h2>CONFIDENTIAL NOTICE</h2>
+
+<p>
+
+Spending More Than
+
+10 Minutes
+
+With This Person
+
+May Cause...
+
+</p>
+
+<ul>
+
+<li>✔ Random Life Advice</li>
+
+<li>✔ Unlimited Book Recommendations</li>
+
+<li>✔ Sudden Motivation</li>
+
+<li>✔ Permanent Friendship</li>
+
+<li>✔ No Escape 😂</li>
+
+</ul>
+
+<button onclick="openTimeMachine()">
+
+⏳ Enter Time Machine
+
+</button>
+
+</div>
+
+</section>
 <button onclick="openTimeMachine()">
 
 ⏳ Enter the Time Machine
@@ -492,43 +616,65 @@ enough copies.<br><br>
     </div>
 
 </section>
+<!-- ================================= -->
+<!-- Celebration Section -->
+<!-- ================================= -->
+
 <section id="celebration">
 
     <div class="celebration-content">
 
-        <h1>🎉 APPY APPY  BORN DAY 🎉</h1>
+        <h1>🎉 APPY APPY BORN DAY CHIPLAK🎉</h1>
 
         <h2>Another Beautiful Chapter Begins...</h2>
 
         <p>
+            Congratulations.<br><br>
 
-            Congratulations.
+            Not just for another birthday.<br><br>
 
-            Not just for another birthday.
-
-            But for the person
-            you've become.
-
+            But for the person you've become.<br><br>
 
             Keep smiling.
-
         </p>
 
         <h3>
-
-            May every dream
-            become your reality.
-
+            May every dream become your reality.
         </h3>
+</section>
+        <!-- End Credits -->
+
+        <div class="signature">
+
+            <p>━━━━━━━━━━━━━━━━━━━━</p>
+
+            <h2>FINAL DISCLAIMER</h2>
+
+            <br>
+
+            <p><strong>If you found any mistakes...</strong></p>
+            <br>
+
+            <p><strong>Please don't give advice.</strong></p>
+
+
+            <br>
+
+            <p><strong>
+Just pretend they're intentional.</strong></p>
+
+            <p> Design and Developed by Mrinalini😌</p>
+
+            <br>
+
+            <p>━━━━━━━━━━━━━━━━━━━━</p>
+
+        </div>
 
     </div>
 
-</section>
-<div class="signature">
 
-Made   by Pooja.
 
-</div>
 <script src="script.js"></script>
 
 </body>

@@ -29,12 +29,27 @@ new Typed("#typing",{
     loop:true
 
 });
-function scrollToReader(){
+function scrollToWarning(){
 
-    document.getElementById("reader").scrollIntoView({
+document.getElementById("warning").scrollIntoView({
 
-        behavior:"smooth"
+behavior:"smooth"
 
+});
+
+}function scrollToJourney(){
+
+document.querySelector(".journey").scrollIntoView({
+
+behavior:"smooth"
+
+});
+
+}
+function scrollToClassified() {
+
+    document.getElementById("classified").scrollIntoView({
+        behavior: "smooth"
     });
 
 }
@@ -47,11 +62,24 @@ function scrollToSky(){
     });
 
 }
-const foodCard = document.querySelector(".personality-card");
+function scrollToNature(){
 
-foodCard.addEventListener("click",()=>{
+document.querySelector(".nature").scrollIntoView({
 
-alert("Breaking News 📰\n\nMutton has officially declared you its biggest fan! 😂");
+behavior:"smooth"
+
+});
+
+}
+const cards=document.querySelectorAll(".personality-card");
+
+cards.forEach(card=>{
+
+card.addEventListener("click",()=>{
+
+alert("🍖 Breaking News!\n\nMutton has officially declared you its biggest fan 😂");
+
+});
 
 });
 function showTime(id){
@@ -82,16 +110,75 @@ function startCelebration(){
     });
 
 }
-function showLetter() {
+/*function showLetter(){
 
-    document.getElementById("letter").style.display = "block";
+document.getElementById("night").style.display="none";
 
-    document.getElementById("letter").scrollIntoView({
-        behavior: "smooth"
-    });
+document.getElementById("letter").style.display="flex";
+
+document.getElementById("letter").scrollIntoView({
+
+behavior:"smooth"
+
+});
+
+}*/
+function showLetter(){
+
+document.getElementById("night").style.display="none";
+
+document.getElementById("letter").style.display="block";
+
+document.getElementById("letter").scrollIntoView({
+
+behavior:"smooth"
+
+});
+
+let facts=document.querySelectorAll(".fact");
+
+let i=0;
+
+setTimeout(function(){
+
+document.getElementById("facts").style.display="block";
+
+showFact();
+
+},2500);
+
+function showFact(){
+
+if(i<facts.length){
+
+facts[i].style.display="block";
+
+i++;
+
+setTimeout(showFact,2500);
+
+}
+
+}
+
+}
+
+function showWarning(){
+
+document.getElementById("letter").style.display="none";
+
+document.getElementById("warning").style.display="flex";
+
+document.getElementById("warning").scrollIntoView({
+
+behavior:"smooth"
+
+});
 
 }
 function openTimeMachine(){
+
+document.getElementById("warning").style.display="none";
 
 document.getElementById("time-machine").style.display="flex";
 
@@ -100,5 +187,37 @@ document.getElementById("time-machine").scrollIntoView({
 behavior:"smooth"
 
 });
+
+}
+function scrollToJourney(){
+
+document.querySelector(".journey").scrollIntoView({
+
+behavior:"smooth"
+
+});
+
+}
+let currentFact=0;
+
+const facts=document.querySelectorAll("#factContainer .fact");
+
+function nextFact(){
+
+facts[currentFact].classList.remove("active");
+
+currentFact++;
+
+if(currentFact<facts.length){
+
+facts[currentFact].classList.add("active");
+
+}
+
+if(currentFact===facts.length-1){
+
+document.getElementById("nextFactBtn").style.display="none";
+
+}
 
 }
