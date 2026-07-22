@@ -724,9 +724,9 @@ font-size:18px;
 }
 .state-image{
 
-width:500px;
+width:350px;
 
-height:500px;
+height:250px;
 
 object-fit:cover;
 
@@ -964,4 +964,74 @@ transform:translateY(0);
 }
 body{
     cursor:url("assets/icons/leaf.png"),auto;
+}
+/* ========================= */
+/* ONE LAST THOUGHT */
+/* ========================= */
+
+.last-message{
+
+    width:90%;
+    max-width:1000px;
+
+    margin:120px auto 80px;
+
+    padding:60px;
+
+    text-align:center;
+
+    background:rgba(255,255,255,0.05);
+
+    border:2px solid rgba(144,238,144,0.4);
+
+    border-radius:25px;
+
+    backdrop-filter:blur(10px);
+
+    box-shadow:0 0 30px rgba(144,238,144,0.25);
+
+    animation:fade 2s ease;
+
+}
+
+.last-message h2{
+
+    font-size:48px;
+
+    color:#90EE90;
+
+    margin-bottom:35px;
+
+    text-shadow:0 0 18px #32cd32;
+
+    letter-spacing:2px;
+
+}
+
+.last-message p{
+
+    font-size:26px;
+
+    color:#f5f5f5;
+
+    line-height:2.1;
+
+    font-weight:500;
+
+}
+
+.last-message p br{
+
+    margin-bottom:12px;
+
+}
+
+.last-message:hover{
+
+    transform:translateY(-6px);
+
+    transition:.5s;
+
+    box-shadow:0 0 45px rgba(50,205,50,.5);
+
 }

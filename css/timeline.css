@@ -165,7 +165,13 @@ overflow:hidden;
 
 .celebration-content{
 
-animation:zoomIn 1.5s;
+    width:100%;
+
+    max-width:1200px;
+
+    margin:auto;
+
+    text-align:center;
 
 }
 
@@ -522,11 +528,17 @@ display:block;
 
 .fact h2{
 
-font-size:34px;
+    color:#00ff66;
 
-margin-bottom:25px;
+    font-size:55px;
 
-color:#00ff88;
+    font-weight:700;
+
+    letter-spacing:2px;
+
+    margin-bottom:20px;
+
+    text-transform:uppercase;
 
 }
 
