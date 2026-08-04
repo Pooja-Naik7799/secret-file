@@ -95,6 +95,21 @@ card.classList.remove("active");
 document.getElementById(id).classList.add("active");
 
 }
+/*function startCelebration(){
+
+    document.getElementById("celebration").style.display="flex";
+
+    document.getElementById("celebration").scrollIntoView({
+        behavior:"smooth"
+    });
+
+    confetti({
+        particleCount:250,
+        spread:180,
+        origin:{y:0.6}
+    });
+
+}*/
 function startCelebration(){
 
     document.getElementById("celebration").style.display="flex";
@@ -108,6 +123,9 @@ function startCelebration(){
         spread:180,
         origin:{y:0.6}
     });
+
+    // Open the final memory after 5 seconds
+    setTimeout(openFinalMemory,5000);
 
 }
 /*function showLetter(){
@@ -219,5 +237,69 @@ if(currentFact===facts.length-1){
 document.getElementById("nextFactBtn").style.display="none";
 
 }
+
+}
+let finalTypedStarted = false;
+
+function startFinalTyping(){
+
+    if(finalTypedStarted) return;
+
+    finalTypedStarted = true;
+
+    new Typed("#lastTyping",{
+
+        strings:[
+
+        "You once said...<br><br>",
+
+        "\"Life feels like an infinite loop...\"<br><br>",
+
+        "Maybe... it isn't.<br><br>",
+
+        "Maybe every closed door,<br>every delay,<br>every unanswered question...<br><br>",
+
+        "is simply life saying,<br><b>'Not yet.'</b><br><br>",
+
+        "Not because you aren't worthy.<br><br>",
+
+        "Not because you aren't capable.<br><br>",
+
+        "But because...<br><br>",
+
+        "Some blessings<br>need the right version of you<br>before they arrive.<br><br>",
+
+        "Trust the timing.<br><br>",
+
+        "Keep walking.<br><br>",
+
+        "One day,<br>everything will make sense.<br><br>",
+
+        "Until then...<br>just keep being you. 🌿"
+
+        ],
+
+        typeSpeed:45,
+
+        backSpeed:0,
+
+        loop:false,
+
+        showCursor:true
+
+    });
+
+}
+function openFinalMemory(){
+
+    document.getElementById("finalMemory").style.display="flex";
+
+    document.getElementById("finalMemory").scrollIntoView({
+
+        behavior:"smooth"
+
+    });
+
+    startFinalTyping();
 
 }
